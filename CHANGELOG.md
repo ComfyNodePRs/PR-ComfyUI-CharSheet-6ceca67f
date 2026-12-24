@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Description/README wording: turnaround produces a 6-view sheet; "5-view" was the legacy compositor-only phrasing
+
 ## 0.1.1
 
 - Registry node id now `ComfyUI-CharSheet` (matches the other packs); icon/banner asset URLs fixed

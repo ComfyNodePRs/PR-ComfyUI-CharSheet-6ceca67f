@@ -1,6 +1,6 @@
 # 🎨 ComfyUI CharSheet
 
-**5-view character sheets for ComfyUI** — close-up, front, left profile, right profile, back on one canvas, ready for keyframe/IC-LoRA pipelines.
+**Character turnaround sheets for ComfyUI** — one MiniMax H3 orbit produces a stitched multi-view sheet (front, left, back, right, three-quarter, close-up), ready for keyframe/IC-LoRA pipelines.
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![version](https://img.shields.io/badge/version-0.1.0-brightgreen)](pyproject.toml)
@@ -12,7 +12,7 @@
 
 # ComfyUI CharSheet
 
-Small ComfyUI nodes for building 5-view character sheets (close-up, front, left profile, right profile, back) — designed for Qwen Image Edit / image-edit turnaround pipelines, works with any IMAGE source.
+Small ComfyUI nodes for building character turnaround sheets — one-run MiniMax H3 orbit generation or manual layout of image-edit views, works with any IMAGE source.
 
 ## Nodes
 
