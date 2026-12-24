@@ -8,7 +8,7 @@
 [![stars](https://img.shields.io/github/stars/huchukato/ComfyUI-CharSheet?style=social)](https://github.com/huchukato/ComfyUI-CharSheet/stargazers)
 [![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
-![ComfyUI CharSheet](banner.png)
+![ComfyUI CharSheet](https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/banner.png)
 
 # ComfyUI CharSheet
 
