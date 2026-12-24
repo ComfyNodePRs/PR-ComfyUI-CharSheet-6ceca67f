@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1
+
+- Registry node id now `ComfyUI-CharSheet` (matches the other packs); icon/banner asset URLs fixed
+
 ## 0.1.0
 
 - Character Sheet Compositor: 5-view turnaround sheet compositor with aspect-ratio solver
