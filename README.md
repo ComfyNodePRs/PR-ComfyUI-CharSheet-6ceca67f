@@ -47,4 +47,4 @@ Generate the 5 views with your image-edit model (e.g. Qwen Image Edit with `<ima
 
 ## License
 
-MIT. Based on the Character Sheet Compositor from [Muse-CharacterSheet-H3](https://github.com/muse-collective-26/Muse-CharacterSheet-H3) (Muse Collective, MIT).
+MIT. Based on the Character Sheet Compositor from [Muse-CharacterSheet-H3](https://github.com/muse-collective-26/Muse-CharacterSheet-H3) (Muse Collective, MIT) — their pack also ships a heavier H3 generation node (multi-ref, CHUNK/CUT prompt compiler, refinement passes); `CharSheetTurnaround` is the minimal single-node take on the same orbit-and-stitch idea, inspired by the NG H3 Director's "Make character sheet".
