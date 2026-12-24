@@ -35,6 +35,10 @@ No extra dependencies — only ComfyUI itself (torch, PIL, numpy).
 
 ### Turnaround from one picture (MiniMax H3)
 
+![Turnaround node in action](https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.png)
+
+<video src="https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.mp4" controls muted playsinline width="100%"></video>
+
 `UNETLoader (ref2va) → CLIPLoader (type: minimax) → VAELoader → LoadImage` into **Character Sheet Turnaround (H3)**. One run orbits the camera around the figure and stitches the views — ~4 min with the `ref2v_turbo` LoRA wired before the model input at `steps: 6`, ~20 steps without it. The default `frame_indices` (`2,24,48,72,96,120` on `length: 124`) land on front / left / back / right / three-quarter / face; `PLACE_PROMPT` in the source is the environment variant (`1280×704`, `length: 243`, frames `2,40,80,120,160,200`, `per_row: 3`). Requires a ComfyUI with the native MiniMax H3 nodes.
 
 ### Manual layout
