@@ -3,7 +3,7 @@
 **5-view character sheets for ComfyUI** — close-up, front, left profile, right profile, back on one canvas, ready for keyframe/IC-LoRA pipelines.
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![version](https://img.shields.io/badge/version-1.1.0-brightgreen)](pyproject.toml)
+[![version](https://img.shields.io/badge/version-0.1.0-brightgreen)](pyproject.toml)
 [![Registry](https://img.shields.io/badge/ComfyUI_Registry-install_from_Manager-8A2BE2)](https://registry.comfy.org/publishers/huchukato/nodes/comfyui-charsheet)
 [![stars](https://img.shields.io/github/stars/huchukato/ComfyUI-CharSheet?style=social)](https://github.com/huchukato/ComfyUI-CharSheet/stargazers)
 [![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>

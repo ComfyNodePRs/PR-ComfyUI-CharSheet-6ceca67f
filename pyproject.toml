@@ -1,7 +1,7 @@
 [project]
 name = "comfyui-charsheet"
 description = "Character sheet compositor and small utilities for ComfyUI (5-view turnaround sheets)"
-version = "1.1.0"
+version = "0.1.0"
 license = { text = "MIT License" }
 dependencies = []
 
