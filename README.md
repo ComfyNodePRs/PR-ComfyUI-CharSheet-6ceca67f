@@ -3,8 +3,8 @@
 **Character turnaround sheets for ComfyUI** — one MiniMax H3 orbit produces a stitched multi-view sheet (front, left, back, right, three-quarter, close-up), ready for keyframe/IC-LoRA pipelines.
 
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![version](https://img.shields.io/badge/version-0.1.0-brightgreen)](pyproject.toml)
-[![Registry](https://img.shields.io/badge/ComfyUI_Registry-install_from_Manager-8A2BE2)](https://registry.comfy.org/publishers/huchukato/nodes/comfyui-charsheet)
+[![version](https://img.shields.io/badge/version-0.1.2-brightgreen)](pyproject.toml)
+[![Registry](https://img.shields.io/badge/ComfyUI_Registry-install_from_Manager-8A2BE2)](https://registry.comfy.org/publishers/huchukato/nodes/ComfyUI-CharSheet)
 [![stars](https://img.shields.io/github/stars/huchukato/ComfyUI-CharSheet?style=social)](https://github.com/huchukato/ComfyUI-CharSheet/stargazers)
 [![Discord](https://img.shields.io/discord/1578889783093231737?style=for-the-badge&logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/kFJ26Hvazm) <a href="https://ko-fi.com/S6S21U9QDE"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="28" alt="ko-fi"></a>
 
@@ -23,7 +23,11 @@ Small ComfyUI nodes for building character turnaround sheets — one-run MiniMax
 
 ## Install
 
-Clone into `ComfyUI/custom_nodes/`:
+```bash
+comfy node install ComfyUI-CharSheet
+```
+
+or clone into `ComfyUI/custom_nodes/`:
 
 ```bash
 git clone https://github.com/huchukato/ComfyUI-CharSheet
@@ -40,6 +44,8 @@ No extra dependencies — only ComfyUI itself (torch, PIL, numpy).
 <video src="https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.mp4" controls muted playsinline width="100%"></video>
 
 `UNETLoader (ref2va) → CLIPLoader (type: minimax) → VAELoader → LoadImage` into **Character Sheet Turnaround (H3)**. One run orbits the camera around the figure and stitches the views — ~4 min with the `ref2v_turbo` LoRA wired before the model input at `steps: 6`, ~20 steps without it. The default `frame_indices` (`2,24,48,72,96,120` on `length: 124`) land on front / left / back / right / three-quarter / face; `PLACE_PROMPT` in the source is the environment variant (`1280×704`, `length: 243`, frames `2,40,80,120,160,200`, `per_row: 3`). Requires a ComfyUI with the native MiniMax H3 nodes.
+
+Tip: wire a background-removal node (e.g. `PixaromaRemoveBackground` with `birefnet_v2_dis5k`, ComfyUI ≥ 0.48) between the loader and the node — the orbit then conditions on the cutout subject only, no backdrop bleed into the invented sides.
 
 ### Manual layout
 
