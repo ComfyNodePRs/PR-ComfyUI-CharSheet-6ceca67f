@@ -39,7 +39,9 @@ No extra dependencies — only ComfyUI itself (torch, PIL, numpy).
 
 ### Turnaround from one picture (MiniMax H3)
 
-![Turnaround node in action](https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.png)
+| With RMBG input prep | Plain `LoadImage` |
+|---|---|
+| ![With RMBG](https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet-2.png) | ![Without RMBG](https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.png) |
 
 <video src="https://raw.githubusercontent.com/huchukato/ComfyUI-CharSheet/master/media/mmh3-charsheet.mp4" controls muted playsinline width="100%"></video>
 
